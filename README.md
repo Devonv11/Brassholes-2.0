@@ -1,0 +1,50 @@
+# The Brassholes – website
+
+Website van **The Brassholes**, een energieke brassband van 14 muzikanten uit Leiden. Op de site lees je wie we zijn, wat we spelen en hoe je ons boekt voor een bruiloft, bedrijfsfeest of evenement. Ook staan er foto's van onze optredens op.
+
+De site is gemaakt met gewone HTML, CSS en JavaScript. Er is geen framework en geen build-stap nodig: open `index.html` in een browser en de site werkt.
+
+## Pagina's
+
+- **Homepage** (`index.html`): over ons, wat we bieden, de nieuwste optredens, boekingsinformatie en een kaart met onze locatie.
+- **Optredens** (`optredens.html`): alle optredens met hun fotoalbum, het nieuwste bovenaan.
+
+Als je op een optreden klikt, gaat een fotoviewer open. Je bladert met de pijltjes, het toetsenbord of door te swipen op je telefoon.
+
+## Mappen
+
+```
+index.html        Homepage
+optredens.html    Pagina met alle optredens
+css/style.css     Opmaak van de hele site
+js/albums.js      Lijst met alle optredens en albums
+js/main.js        Menu, fotoviewer en animaties
+img/              Logo en een map met foto's per optreden
+```
+
+De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Zo staan ze op volgorde van oud naar nieuw.
+
+## Een optreden toevoegen
+
+1. Maak een nieuwe map in `img/`, met eerst het jaartal: bijvoorbeeld `img/2027_koningsdag`.
+2. Zet de foto's in die map als `1.jpg`, `2.jpg`, `3.jpg`, enzovoort. Gebruik foto's van ongeveer 1600 pixels breed.
+3. Maak in die map een submap `thumbs/` met kleinere versies van dezelfde foto's (ongeveer 600 pixels), met precies dezelfde namen.
+4. Voeg in `js/albums.js` **bovenaan** de lijst een regel toe:
+
+   ```js
+   { id: 'koningsdag-2027', dir: '2027_koningsdag', count: 8, cover: 3, year: 2027,
+     title: 'Koningsdag', desc: 'Een korte beschrijving van het optreden' },
+   ```
+
+   - `id`: unieke naam, wordt gebruikt in de link naar het album
+   - `dir`: naam van de map in `img/`
+   - `count`: aantal foto's
+   - `cover`: nummer van de foto die als omslag wordt getoond
+   - `year`: jaartal
+   - `title` en `desc`: titel en korte beschrijving
+
+Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste twee optredens uit de lijst komen ook op de homepage. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
+
+## Contact
+
+Wil je ons boeken? Mail naar [bholes.brass@gmail.com](mailto:bholes.brass@gmail.com).
