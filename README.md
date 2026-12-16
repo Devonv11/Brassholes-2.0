@@ -44,7 +44,7 @@ De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Z
    - `year`: jaartal
    - `title` en `desc`: titel en korte beschrijving
 
-Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste drie optredens uit de lijst komen ook op de homepage. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
+Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes optredens uit de lijst komen ook op de homepage. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
 
 ## Contact
 

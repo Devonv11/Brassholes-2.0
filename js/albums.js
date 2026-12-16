@@ -13,7 +13,7 @@
 //
 // De bovenste HOME_ALBUMS optredens verschijnen ook op de homepage.
 
-const HOME_ALBUMS = 3;
+const HOME_ALBUMS = 6;
 
 const ALBUMS = [
   { id: 'kap-nah-2026', dir: '2026_kapnah', count: 4, cover: 1, year: 2026,
