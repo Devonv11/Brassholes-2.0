@@ -40,10 +40,11 @@ De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Z
    - `dir`: naam van de map in `img/`
    - `count`: aantal foto's
    - `cover`: nummer van de foto die als omslag wordt getoond
+   - `prize` (optioneel): tekst voor het bekerlabel op het album, bv. `prize: 'Kampioen'`
    - `year`: jaartal
    - `title` en `desc`: titel en korte beschrijving
 
-Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste twee optredens uit de lijst komen ook op de homepage. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
+Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste drie optredens uit de lijst komen ook op de homepage. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
 
 ## Contact
 

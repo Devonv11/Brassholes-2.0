@@ -265,6 +265,13 @@ svg .fill { fill: currentColor; stroke: none; }
 }
 .album:hover img { transform: scale(1.06); }
 .album:hover::after { background: linear-gradient(to top, rgb(14 14 16 / .95), rgb(251 203 12 / .25)); }
+.album__prize {
+  position: absolute; top: 1rem; right: 1rem; z-index: 1; display: inline-flex; align-items: center; gap: .4rem;
+  background: var(--yellow); color: var(--ink); font-size: .78rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; padding: .4rem .75rem .4rem .55rem; border-radius: 999px;
+  box-shadow: 0 4px 14px rgb(0 0 0 / .35);
+}
+.album__prize svg { width: 18px; height: 18px; fill: currentColor; }
 .album__caption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 1.6rem 1.8rem; }
 .album__meta {
   display: inline-block; font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
@@ -357,6 +364,10 @@ svg .fill { fill: currentColor; stroke: none; }
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
 /* ---------- Responsive ---------- */
+@media (min-width: 1100px) {
+  .albums { grid-template-columns: repeat(3, 1fr); }
+  .album__caption { padding: 1.3rem 1.4rem; }
+}
 @media (max-width: 960px) {
   .about { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
