@@ -35,7 +35,7 @@ const ALBUMS = [
   { id: 'minerva-2023', dir: '2023_minerva', count: 6, cover: 6, year: 2023,
     title: 'Minerva', desc: 'Een volle zaal en een kolkend feest bij Minerva' },
   { id: 'groenlo-2023', dir: '2023_groenlo', count: 14, cover: 13, year: 2023, prize: '1e prijs',
-    title: 'Grolse Dweilorkestendag', desc: 'Winnaars van de Grolse Dweilorkestendag in Groenlo' },
+    title: 'Groenlo', desc: 'Winnaars van de Dweilorkestendag in Groenlo' },
   { id: 'brassholerfest-2023', dir: '2023_brassholerfest', count: 8, cover: 3, year: 2023,
     title: 'Brassholerfest', desc: 'Ons eigen feest, in lederhosen en met gele hoedjes' },
   { id: 'scheltema-2023', dir: '2023_scheltema', count: 4, cover: 2, year: 2023,
