@@ -83,6 +83,20 @@ p { margin: 0 0 1rem; }
 .btn--outline-dark { background: transparent; border-color: var(--ink); color: var(--ink); }
 .btn--outline-dark:hover { background: var(--ink); color: var(--yellow); box-shadow: none; }
 
+/* ---------- Inlogknop ---------- */
+.nav__login svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+
+/* ---------- Melding (toast) ---------- */
+.toast {
+  position: fixed; left: 50%; top: calc(var(--header-h) + 1rem); z-index: 60;
+  padding: .85rem 1.4rem; border-radius: 999px; white-space: nowrap;
+  background: var(--yellow); color: var(--ink); font-weight: 600;
+  box-shadow: 0 12px 34px -10px rgb(0 0 0 / .6);
+  opacity: 0; pointer-events: none; transform: translate(-50%, -10px);
+  transition: opacity .3s, transform .3s var(--ease);
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
 /* ---------- Header / nav ---------- */
 .site-header {
   position: fixed; inset: 0 0 auto; z-index: 50;
@@ -136,6 +150,7 @@ p { margin: 0 0 1rem; }
   .nav__menu a:not(.btn) { display: block; padding: .9rem 0; font-size: 1.1rem; border-bottom: 1px solid var(--line); }
   .nav__menu a:not(.btn)::after { display: none; }
   .nav__menu .btn { margin-top: 1rem; width: 100%; padding: .95rem; font-size: 1rem; }
+  .nav__menu .nav__login { margin-top: .6rem; }
   .site-header:has(.is-open) { background: var(--ink); }
 }
 

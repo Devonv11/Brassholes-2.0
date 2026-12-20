@@ -149,6 +149,22 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
   });
 });
 
+/* ---------- Inloggen (nog niet beschikbaar) ---------- */
+const toast = $('[data-toast]');
+let toastTimer;
+const showToast = (text) => {
+  toast.textContent = text;
+  toast.classList.add('is-visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2500);
+};
+document.querySelectorAll('[data-login]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    setMenu(false);
+    showToast('Inloggen: coming soon!');
+  });
+});
+
 /* ---------- Scroll-animaties ---------- */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
