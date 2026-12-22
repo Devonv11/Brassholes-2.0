@@ -18,7 +18,9 @@ index.html        Homepage
 optredens.html    Pagina met alle optredens
 css/style.css     Opmaak van de hele site
 js/albums.js      Lijst met alle optredens en albums
+js/init.js        Zet een class als JavaScript aanstaat
 js/main.js        Menu, fotoviewer en animaties
+fonts/            Lettertypen (Inter en Bricolage Grotesque, met licentie)
 img/              Logo en een map met foto's per optreden
 ```
 
@@ -45,6 +47,11 @@ De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Z
    - `title` en `desc`: titel en korte beschrijving
 
 Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes optredens uit de lijst komen ook op de homepage, in twee rijen: op een telefoon zie je er 2, op een middelgroot scherm 4 en op een groot scherm 6. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
+
+## Privacy en beveiliging
+
+- De lettertypen staan in `fonts/`, dus daarvoor is geen verbinding met Google nodig.
+- Bovenin elke pagina staat een Content Security Policy. Die blokkeert scripts, afbeeldingen en andere inhoud van buitenaf en ook inline `<script>`- en `style`-code. Voeg je een externe dienst toe, zet het adres dan in die regel, anders laadt hij niet.
 
 ## Contact
 
