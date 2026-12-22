@@ -46,7 +46,7 @@ De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Z
    - `year`: jaartal
    - `title` en `desc`: titel en korte beschrijving
 
-Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes optredens uit de lijst komen ook op de homepage, in twee rijen: op een telefoon zie je er 2, op een middelgroot scherm 4 en op een groot scherm 6. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
+Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes optredens uit de lijst komen ook op de homepage, het nieuwste groot: op een telefoon zie je er 2, op een middelgroot scherm 5 en op een groot scherm 6. De vijf prijzen in het gele kampioensblok staan los daarvan in `index.html`. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
 
 ## Privacy en beveiliging
 
