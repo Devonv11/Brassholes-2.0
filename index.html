@@ -34,86 +34,74 @@
         <li><a href="#over-ons">Over ons</a></li>
         <li><a href="#optredens">Optredens</a></li>
         <li><a href="#boeken" class="btn btn--small">Boek ons</a></li>
-        <li><button type="button" class="btn btn--small btn--ghost nav__login" data-login>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Inloggen</button></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Opening: de foto blijft vrij, logo en knop staan eronder -->
     <section class="hero">
-      <img class="hero__bg" src="img/hero.jpg" alt="" fetchpriority="high">
-      <div class="hero__content container">
-        <img class="hero__logo" src="img/logo.png" alt="The Brassholes" width="1544" height="996">
+      <img class="hero__photo" src="img/hero.jpg" alt="The Brassholes in gele pakken met hun beker in een straat in Groenlo" width="2400" height="1350" fetchpriority="high">
+      <div class="hero__bar container">
+        <h1 class="hero__title"><img class="hero__logo" src="img/logo.png" alt="The Brassholes" width="1544" height="996"></h1>
         <p class="hero__tagline">Energieke brassband uit Leiden. Van rock tot pop, van swing tot Nederlandstalig.</p>
-        <div class="hero__actions">
-          <a class="btn" href="#boeken">Neem contact met ons op</a>
-        </div>
+        <a class="btn" href="#boeken">Neem contact met ons op</a>
       </div>
-      <a class="hero__scroll" href="#over-ons" aria-label="Scroll naar beneden"></a>
     </section>
 
-    <!-- Over ons -->
-    <section class="section" id="over-ons">
-      <div class="container about">
-        <div class="about__text reveal">
-          <p class="eyebrow">Over ons</p>
+    <!-- Kampioen en over ons: één geel vlak -->
+    <section class="yellow champ" aria-labelledby="champ-title">
+      <div class="container">
+        <h2 class="champ__title" id="champ-title"><span class="champ__five">5x</span> <span>Nederlands kampioen</span></h2>
+        <ul class="wins" aria-label="Gewonnen eerste prijzen">
+          <li><a href="#album/bemmel-2024" data-open-album="bemmel-2024"><span class="wins__year">2024</span><span class="wins__name">Bemmelse Dweildag</span></a></li>
+          <li><a href="#album/bemmel-2023" data-open-album="bemmel-2023"><span class="wins__year">2023</span><span class="wins__name">Bemmelse Dweildag</span></a></li>
+          <li><a href="#album/groenlo-2023" data-open-album="groenlo-2023"><span class="wins__year">2023</span><span class="wins__name">Dweilorkestendag Groenlo</span></a></li>
+          <li><a href="#album/delfzijl-2022" data-open-album="delfzijl-2022"><span class="wins__year">2022</span><span class="wins__name">Delfzielster Dweildag</span></a></li>
+          <li><a href="#album/helmond-2021" data-open-album="helmond-2021"><span class="wins__year">2021</span><span class="wins__name">Blaasfestijn Helmond</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="yellow about" id="over-ons">
+      <div class="container about__grid">
+        <div class="about__text">
           <h2>Jong, luid en met heel veel plezier</h2>
           <p class="lead">Wij zijn The Brassholes: een jonge groep gemotiveerde muzikanten die samen een lekker stukje muziek maken.</p>
-          <p>Op 22 november 2018 begonnen we als brass sextet. Dat veranderde al snel, en voor we het wisten stonden we met maar liefst 14 muzikanten op het podium. We spelen allerlei genres en schrijven alle arrangementen zelf. Dat doen we nog steeds met erg veel plezier. En niet zonder succes: we zijn al 5 keer Nederlands kampioen geworden.</p>
-          <p>Zoek je een leuke en gezellige band voor je bruiloft, bedrijfsfeest of evenement? Dan staan wij voor je klaar.</p>
+          <p>Op 22 november 2018 begonnen we als brass sextet. Dat veranderde al snel, en voor we het wisten stonden we met maar liefst 14 muzikanten op het podium. We spelen allerlei genres en schrijven alle arrangementen zelf. Dat doen we nog steeds met erg veel plezier.</p>
         </div>
-        <dl class="stats reveal">
-          <div class="stat"><dt>Opgericht</dt><dd>2018</dd></div>
-          <div class="stat"><dt>Muzikanten</dt><dd>14</dd></div>
-          <div class="stat"><dt>Arrangementen</dt><dd>Eigen</dd></div>
-          <div class="stat"><dt>Nederlands kampioen</dt><dd>5x</dd></div>
-        </dl>
+        <img class="about__photo" src="img/2025_groenlo/9.jpg" alt="De blazers buigen al spelend voorover op straat in Groenlo" loading="lazy">
       </div>
     </section>
 
-    <!-- Wat we bieden -->
-    <section class="section section--alt" aria-labelledby="aanbod-title">
+    <!-- Muziek: video en speler naast elkaar -->
+    <section class="section music" aria-labelledby="muziek-title">
       <div class="container">
-        <p class="eyebrow">Wat hebben wij te bieden?</p>
-        <h2 id="aanbod-title">Muziek voor elke gelegenheid</h2>
-        <div class="cards">
-          <article class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <h2 id="muziek-title">Muziek voor elke gelegenheid</h2>
+        <div class="music__grid">
+          <figure class="music__video">
+            <div class="video" data-video="440qZpEy9F0">
+              <button type="button" class="video__play" aria-label="Video afspelen: Brassholes Night Fever">
+                <img src="img/2025_nightfever/12.jpg" alt="" loading="lazy">
+                <span class="video__icon"></span>
+              </button>
             </div>
-            <h3>Live optredens</h3>
-            <p>Bruiloft, bedrijfsborrel, festival of straatfeest: wij brengen de energie en zetten de dansvloer in vuur en vlam.</p>
-            <a class="card__link" href="#boeken">Vraag ons aan</a>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" class="fill"/></svg>
-            </div>
-            <h3>Video's</h3>
-            <p>Op YouTube zetten we regelmatig nieuwe video's van onze laatste optredens. Kijk ze daar allemaal terug.</p>
-            <a class="card__link" href="https://www.youtube.com/channel/UC1WdshK9ruFl4I20kiDaQBA" target="_blank" rel="noopener">Naar YouTube</a>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.8c3-.8 6-.4 8.5.9M8 15.8c2.4-.6 4.6-.3 6.5.7"/></svg>
-            </div>
-            <h3>Muziek</h3>
-            <p>Van rock tot pop en van swing tot Nederlandstalig: je kan het zo gek niet bedenken. Luister naar ons nieuwste album <strong>Vexillum</strong>.</p>
-            <iframe class="card__player" src="https://open.spotify.com/embed/album/5JMJxB54qsyTfcouITWnaB?utm_source=generator&amp;theme=0"
-              title="Speler voor het album Vexillum op Spotify" height="152" loading="lazy"
+            <figcaption>Night Fever, 2025. <a href="https://www.youtube.com/channel/UC1WdshK9ruFl4I20kiDaQBA" target="_blank" rel="noopener">Meer video's op YouTube</a></figcaption>
+          </figure>
+          <div class="music__album">
+            <iframe class="music__player" src="https://open.spotify.com/embed/album/5JMJxB54qsyTfcouITWnaB?utm_source=generator&amp;theme=0"
+              title="Speler voor het album Vexillum op Spotify" loading="lazy"
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-            <a class="card__link" href="https://open.spotify.com/artist/1w4DgKmWBPoQCRw3SY2z5X" target="_blank" rel="noopener">Naar Spotify</a>
-          </article>
+            <p>Ons nieuwste album, Vexillum. <a href="https://open.spotify.com/artist/1w4DgKmWBPoQCRw3SY2z5X" target="_blank" rel="noopener">Alles op Spotify</a></p>
+          </div>
         </div>
+        <p class="music__where">We spelen op bruiloften, wedstrijden, bedrijfsfeesten, festivals en straatfeesten.</p>
       </div>
     </section>
 
     <!-- Optredens (nieuwste, de rest staat op optredens.html) -->
     <section class="section" id="optredens">
       <div class="container">
-        <p class="eyebrow">Album</p>
         <h2>Recente optredens</h2>
         <p class="section__intro">Klik op een optreden om de foto's te bekijken.</p>
         <div class="albums" data-albums="home"></div>
@@ -124,9 +112,8 @@
     </section>
 
     <!-- Boeken -->
-    <section class="section booking" id="boeken">
+    <section class="section yellow booking" id="boeken">
       <div class="container container--narrow booking__inner reveal">
-        <p class="eyebrow">Boeken</p>
         <h2>Wil je ons boeken voor je evenement?</h2>
         <p class="lead">Stuur ons een mailtje met de datum, locatie en het soort optreden. We reageren zo snel mogelijk.</p>
         <div class="booking__actions">
@@ -157,6 +144,7 @@
         <li><a href="https://open.spotify.com/artist/1w4DgKmWBPoQCRw3SY2z5X" target="_blank" rel="noopener" aria-label="Spotify">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.8c3-.8 6-.4 8.5.9M8 15.8c2.4-.6 4.6-.3 6.5.7"/></svg></a></li>
       </ul>
+      <button type="button" class="footer__login" data-login>Inloggen voor leden</button>
       <p class="footer__copy">&copy; <span data-year>2026</span> The Brassholes · Leiden</p>
     </div>
   </footer>

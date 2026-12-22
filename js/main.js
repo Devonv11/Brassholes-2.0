@@ -50,7 +50,7 @@ document.querySelectorAll('[data-albums]').forEach((albumGrid) => {
     <img src="${photo(a, a.cover)}" alt="" loading="lazy">
     ${a.prize ? `<span class="album__prize"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h4v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 7.6 13 5 5 0 0 1 3 8V5h4V3Zm0 4H5v1a3 3 0 0 0 2 2.8V7Zm10 0v3.8A3 3 0 0 0 19 8V7h-2Z"/></svg>${a.prize}</span>` : ''}
     <span class="album__caption">
-      <span class="album__meta">${a.year} · ${a.count} foto's</span>
+      <span class="album__meta">${a.year}, ${a.count} foto's</span>
       <span class="album__title">${a.title}</span>
       <span class="album__desc">${a.desc.replace(/&/g, '&amp;')}</span>
     </span>
@@ -59,6 +59,11 @@ document.querySelectorAll('[data-albums]').forEach((albumGrid) => {
     const btn = e.target.closest('[data-album]');
     if (btn) openAlbum(btn.dataset.album);
   });
+});
+
+// Links buiten het raster die een album openen, bv. de gewonnen prijzen
+document.querySelectorAll('[data-open-album]').forEach((link) => {
+  link.addEventListener('click', (e) => { e.preventDefault(); openAlbum(link.dataset.openAlbum); });
 });
 
 /* ---------- Fotoviewer ---------- */
