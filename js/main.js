@@ -135,20 +135,6 @@ document.querySelectorAll('[data-video]').forEach((el) => {
   });
 });
 
-/* ---------- Spotify en Google Maps: pas laden na klik ---------- */
-document.querySelectorAll('[data-embed]').forEach((el) => {
-  $('[data-embed-load]', el).addEventListener('click', () => {
-    const frame = document.createElement('iframe');
-    frame.title = el.dataset.embedTitle;
-    if (el.dataset.embedAllow) frame.allow = el.dataset.embedAllow;
-    frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    frame.src = el.dataset.embed;
-    el.classList.add('is-loaded');
-    el.replaceChildren(frame);
-    frame.focus();
-  });
-});
-
 /* ---------- E-mailadres kopiëren ---------- */
 document.querySelectorAll('[data-copy]').forEach((btn) => {
   btn.addEventListener('click', async () => {

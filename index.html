@@ -2,8 +2,6 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <!-- Alleen eigen bestanden toestaan; externe spelers en de kaart staan bij frame-src -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://open.spotify.com https://www.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Brassholes – brassband uit Leiden</title>
   <meta name="description" content="The Brassholes: een energieke brassband van 14 muzikanten uit Leiden. Boek ons voor je bruiloft, bedrijfsfeest of evenement.">
@@ -13,10 +11,11 @@
   <meta property="og:image" content="img/hero.jpg">
   <link rel="icon" href="img/logo.png">
 
-  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/init.js"></script>
+  <script>document.documentElement.classList.add('js')</script>
   <script src="js/albums.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
@@ -101,11 +100,9 @@
             </div>
             <h3>Muziek</h3>
             <p>Van rock tot pop en van swing tot Nederlandstalig: je kan het zo gek niet bedenken. Luister naar ons nieuwste album <strong>Vexillum</strong>.</p>
-            <div class="embed embed--player" data-embed="https://open.spotify.com/embed/album/5JMJxB54qsyTfcouITWnaB?utm_source=generator&amp;theme=0"
-              data-embed-title="Speler voor het album Vexillum op Spotify" data-embed-allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-              <button type="button" class="btn btn--small" data-embed-load>Speler laden</button>
-              <p class="embed__note">Spotify ontvangt dan gegevens, zoals je IP-adres.</p>
-            </div>
+            <iframe class="card__player" src="https://open.spotify.com/embed/album/5JMJxB54qsyTfcouITWnaB?utm_source=generator&amp;theme=0"
+              title="Speler voor het album Vexillum op Spotify" height="152" loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
             <a class="card__link" href="https://open.spotify.com/artist/1w4DgKmWBPoQCRw3SY2z5X" target="_blank" rel="noopener">Naar Spotify</a>
           </article>
         </div>
@@ -140,12 +137,8 @@
 
     <!-- Kaart -->
     <section class="map" aria-label="Locatie">
-      <div class="embed embed--map" data-embed="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2447.5899901120415!2d4.507949715986525!3d52.15996577060034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c69c847d5d4d%3A0xf05eecf577d0352!2sJ.C.%20de%20Rijpstraat%2C%20Leiden!5e0!3m2!1snl!2snl!4v1593676838916!5m2!1snl!2snl"
-        data-embed-title="Kaart: J.C. de Rijpstraat, Leiden">
-        <p class="embed__title">J.C. de Rijpstraat, Leiden</p>
-        <button type="button" class="btn btn--small" data-embed-load>Kaart laden</button>
-        <p class="embed__note">Google ontvangt dan gegevens, zoals je IP-adres.</p>
-      </div>
+      <iframe title="Kaart: J.C. de Rijpstraat, Leiden" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2447.5899901120415!2d4.507949715986525!3d52.15996577060034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c69c847d5d4d%3A0xf05eecf577d0352!2sJ.C.%20de%20Rijpstraat%2C%20Leiden!5e0!3m2!1snl!2snl!4v1593676838916!5m2!1snl!2snl"></iframe>
     </section>
   </main>
 
