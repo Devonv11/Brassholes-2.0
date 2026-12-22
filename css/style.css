@@ -2,6 +2,16 @@
    The Brassholes – stylesheet
    ========================================================== */
 
+/* Lettertypen (eigen bestanden, dus geen verbinding met Google) */
+@font-face {
+  font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../fonts/inter.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bricolage Grotesque"; font-weight: 200 800; font-display: swap;
+  src: url("../fonts/bricolage-grotesque.woff2") format("woff2");
+}
+
 :root {
   --yellow: #fbcb0c;
   --yellow-dark: #d9ae00;
@@ -239,7 +249,14 @@ p { margin: 0 0 1rem; }
 .card__link:hover::after { margin-left: .3rem; }
 
 /* Spotify-speler in de tegel Muziek */
-.card__player { width: 100%; height: 152px; border: 0; border-radius: 12px; margin: .4rem 0 1.4rem; background: var(--ink-2); }
+/* Externe inhoud (Spotify, Google Maps): laadt pas na een klik */
+.embed { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; padding: 1rem; text-align: center; line-height: 1.4; background: var(--ink-2); }
+.embed iframe { display: block; width: 100%; height: 100%; border: 0; }
+.embed.is-loaded { padding: 0; }
+.embed .embed__title { margin: 0; font: 600 1.15rem/1.2 var(--font-display); color: var(--text); }
+.embed .embed__note { margin: 0; font-size: .85rem; color: var(--muted); }
+.embed--player { height: 152px; border-radius: 12px; overflow: hidden; margin: .4rem 0 1.4rem; background: var(--ink-3); }
+.embed--map { height: 380px; }
 
 svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 svg .fill { fill: currentColor; stroke: none; }
@@ -312,8 +329,7 @@ svg .fill { fill: currentColor; stroke: none; }
 .booking__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 2rem; }
 
 /* Map */
-.map { line-height: 0; }
-.map iframe { width: 100%; height: 380px; border: 0; filter: grayscale(1) invert(.92) contrast(.9); }
+.map iframe { filter: grayscale(1) invert(.92) contrast(.9); }
 
 /* Footer */
 .footer { padding: 4rem 0 3rem; border-top: 1px solid var(--line); }
@@ -435,7 +451,7 @@ svg .fill { fill: currentColor; stroke: none; }
   .lightbox__thumbs { gap: .4rem; padding: .75rem 1rem calc(1rem + env(safe-area-inset-bottom)); }
   .lightbox__thumbs button { width: 64px; height: 46px; }
 
-  .map iframe { height: 260px; }
+  .embed--map { height: 260px; }
   .footer { padding: 3rem 0 2.5rem; }
   .to-top { right: 1rem; bottom: 1rem; width: 44px; height: 44px; }
 }
