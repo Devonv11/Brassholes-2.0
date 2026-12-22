@@ -28,7 +28,7 @@
     const li = make('li', 'tl__item');
     if (item.win) li.classList.add('tl__item--win');
     const body = make('div', 'tl__body');
-    const time = make('time', 'tl__date', new Date(y, m - 1, d).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long' }));
+    const time = make('time', 'tl__date', item.dateText || new Date(y, m - 1, d).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long' }));
     time.dateTime = `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
     body.append(time, make('h3', 'tl__title', item.title));
     if (item.text) body.append(make('p', 'tl__text', item.text));
