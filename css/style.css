@@ -292,6 +292,8 @@ svg .fill { fill: currentColor; stroke: none; }
 .footer { padding: 4rem 0 3rem; border-top: 1px solid var(--line); }
 .footer__inner { display: grid; justify-items: center; gap: 1.8rem; text-align: center; }
 .footer__logo { width: 150px; opacity: .9; }
+.footer__timeline { margin-top: -1rem; padding: .7rem 1rem; color: rgb(255 255 255 / .5); font-size: .85rem; line-height: 1.4; text-decoration: none; }
+.footer__timeline:hover, .footer__timeline:focus-visible { color: var(--yellow); }
 .footer__login { padding: .6rem 1rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: .95rem; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 .footer__login:hover { color: #fff; }
 .socials { display: flex; gap: .8rem; list-style: none; padding: 0; margin: 0; }

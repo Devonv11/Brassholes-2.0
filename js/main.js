@@ -4,7 +4,9 @@
 const findAlbum = (id) => ALBUMS.find((a) => a.id === id);
 
 const $ = (sel, root = document) => root.querySelector(sel);
-const photo = (album, n, thumb = false) => `img/${album.dir}/${thumb ? 'thumbs/' : ''}${n}.jpg`;
+// Pagina's in een submap (zoals Timeline/) zetten data-base="../" op <html>
+const BASE = document.documentElement.dataset.base || '';
+const photo = (album, n, thumb = false) => `${BASE}img/${album.dir}/${thumb ? 'thumbs/' : ''}${n}.jpg`;
 
 /* ---------- Header & navigatie ---------- */
 const header = $('[data-header]');

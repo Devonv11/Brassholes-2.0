@@ -1,0 +1,53 @@
+/* The Brassholes – tijdlijn */
+.tl-page { position: relative; isolation: isolate; }
+.tl-page .page-hero h1 { max-width: 16ch; }
+.tl-intro { max-width: 46ch; }
+.tl-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.tl-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s; }
+.tl-bg img:not([src]) { display: none; }
+.tl-bg img.is-visible { opacity: .16; }
+
+.tl-years { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin-top: 1.5rem; }
+.tl-years a { padding: .5rem 0; color: var(--yellow); font: 800 1.25rem/1.2 var(--font-display); text-underline-offset: .25em; }
+
+/* Gele lijn in het midden */
+.tl { --gap: clamp(2.5rem, 5vw, 4.5rem); position: relative; padding: clamp(3rem, 6vw, 5rem) 0 clamp(5rem, 9vw, 8rem); }
+.tl::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: var(--yellow); }
+.tl__year {
+  position: relative; width: max-content; margin: 0 auto; padding: .1em .22em; scroll-margin-top: calc(var(--header-h) + 1rem);
+  background: var(--yellow); color: var(--ink); font-size: clamp(3.5rem, 2rem + 8vw, 8rem); line-height: 1; letter-spacing: -.04em;
+}
+.tl__list { list-style: none; margin: 0; padding: clamp(3rem, 6vw, 5rem) 0; display: grid; gap: clamp(3.5rem, 7vw, 6rem); }
+.tl__item { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: calc(var(--gap) * 2); align-items: center; }
+.tl__item::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px; border-radius: 50%;
+  background: var(--ink); border: 4px solid var(--yellow); transition: background .3s, scale .3s var(--ease);
+}
+.tl__item.is-current::before { background: var(--yellow); scale: 1.35; }
+.tl__body { grid-row: 1; }
+.tl__media { grid-row: 1; }
+.tl__item:nth-child(odd) .tl__body { grid-column: 2; }
+.tl__item:nth-child(odd) .tl__media { grid-column: 1; }
+.tl__item:nth-child(even) .tl__body { grid-column: 1; }
+.tl__item:nth-child(even) .tl__media { grid-column: 2; }
+.tl__date { display: block; margin-bottom: .35rem; color: var(--yellow); font-weight: 600; }
+.tl__title { margin-bottom: .7rem; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.2rem); font-weight: 800; line-height: 1.1; text-wrap: balance; overflow-wrap: break-word; }
+.tl__text { margin: 0; max-width: 60ch; color: rgb(255 255 255 / .84); font-size: 1rem; line-height: 1.65; }
+.tl__album { margin-top: 1rem; padding: .55rem 0; border: 0; background: none; color: var(--yellow); font: 600 1rem/1.4 var(--font-body); text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
+.tl__album:hover { color: #fff; }
+.tl__item:nth-child(odd) .tl__media { justify-self: end; }
+
+/* Gewonnen: geel vlak */
+.tl__item--win .tl__body { padding: clamp(1.4rem, 2.5vw, 2.2rem); background: var(--yellow); }
+.tl__item--win .tl__body > * { color: var(--ink); }
+.tl__item--win .tl__title { font-size: clamp(1.8rem, 1.3rem + 2vw, 2.9rem); }
+.tl__item--win :focus-visible { outline-color: var(--ink); }
+
+@media (max-width: 760px) {
+  .tl::before { left: 9px; }
+  .tl__year { margin-left: 0; }
+  .tl__list { gap: 3.25rem; padding: 2.75rem 0; }
+  .tl__item { grid-template-columns: minmax(0, 1fr); padding-left: 2.6rem; row-gap: 1.1rem; }
+  .tl__item::before { left: 9px; top: 14px; }
+  .tl__item:nth-child(n) .tl__body, .tl__item:nth-child(n) .tl__media { grid-column: 1; grid-row: auto; justify-self: start; }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="nl" data-base="../">
+<head>
+  <meta charset="UTF-8">
+  <!-- Alleen eigen bestanden toestaan; externe spelers en de kaart staan bij frame-src -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tijdlijn – The Brassholes</title>
+  <meta name="description" content="De geschiedenis van The Brassholes: van sextet in 2018 tot vijf keer kampioen.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0e0e10">
+  <meta property="og:title" content="Tijdlijn – The Brassholes">
+  <meta property="og:description" content="Van sextet in 2018 tot vijf keer kampioen.">
+  <meta property="og:image" content="../img/hero.jpg">
+  <link rel="icon" href="../img/logo.png">
+
+  <link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/timeline.css">
+  <script src="../js/init.js"></script>
+  <script src="../js/albums.js" defer></script>
+  <script src="../js/timeline-data.js" defer></script>
+  <script src="../js/timeline.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tijdlijn">Naar inhoud</a>
+
+  <!-- Navigatie -->
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Hoofdmenu">
+      <a class="nav__brand" href="../index.html">The Brassholes</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu openen" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu" data-nav-menu>
+        <li><a href="../index.html#over-ons">Over ons</a></li>
+        <li><a href="../optredens.html">Optredens</a></li>
+        <li><a href="#boeken" class="btn btn--small">Boek ons</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top" class="tl-page">
+    <div class="tl-bg" data-tl-bg aria-hidden="true"><img alt=""><img alt=""></div>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Van sextet tot vijf gele vaandels</h1>
+        <p class="lead tl-intro">Het verhaal van The Brassholes sinds 2018, met het nieuwste bovenaan.</p>
+        <nav class="tl-years" aria-label="Ga naar jaar" data-tl-years></nav>
+      </div>
+    </section>
+    <section class="tl container" id="tijdlijn" aria-label="Tijdlijn" data-tl></section>
+
+    <!-- Boeken -->
+    <section class="section yellow booking" id="boeken">
+      <div class="container container--narrow booking__inner reveal">
+        <h2>Wil je ons boeken voor je evenement?</h2>
+        <p class="lead">Stuur ons een mailtje met de datum, locatie en het soort optreden. We reageren zo snel mogelijk.</p>
+        <div class="booking__actions">
+          <a class="btn btn--dark" href="mailto:bholes.brass@gmail.com?subject=Boekingsaanvraag%20The%20Brassholes">Mail bholes.brass@gmail.com</a>
+          <button class="btn btn--outline-dark" data-copy="bholes.brass@gmail.com">Kopieer e-mailadres</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img class="footer__logo" src="../img/logo.png" alt="The Brassholes" loading="lazy" width="1544" height="996">
+      <ul class="socials" aria-label="Social media">
+        <li><a href="https://www.facebook.com/bholes.brass/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M15 8h-2a2 2 0 0 0-2 2v12M8 13h6"/></svg></a></li>
+        <li><a href="https://www.youtube.com/channel/UC1WdshK9ruFl4I20kiDaQBA" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" class="fill"/></svg></a></li>
+        <li><a href="https://www.instagram.com/the_brass_holes/?hl=nl" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" class="fill"/></svg></a></li>
+        <li><a href="https://open.spotify.com/artist/1w4DgKmWBPoQCRw3SY2z5X" target="_blank" rel="noopener" aria-label="Spotify">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.5-.6 10.5 1M7.5 12.8c3-.8 6-.4 8.5.9M8 15.8c2.4-.6 4.6-.3 6.5.7"/></svg></a></li>
+      </ul>
+      <button type="button" class="footer__login" data-login>Inloggen voor leden</button>
+      <p class="footer__copy">&copy; <span data-year>2026</span> The Brassholes · Leiden</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <a class="to-top" href="#top" aria-label="Terug naar boven" data-to-top></a>
+
+  <!-- Fotoviewer -->
+  <dialog class="lightbox" data-lightbox aria-label="Fotoviewer">
+    <div class="lightbox__bar">
+      <div>
+        <p class="lightbox__title" data-lb-title></p>
+        <p class="lightbox__count" data-lb-count></p>
+      </div>
+      <button class="lightbox__close" data-lb-close aria-label="Sluiten">&times;</button>
+    </div>
+    <div class="lightbox__stage">
+      <button class="lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="Vorige foto">&#8249;</button>
+      <img class="lightbox__img" data-lb-img alt="">
+      <button class="lightbox__nav lightbox__nav--next" data-lb-next aria-label="Volgende foto">&#8250;</button>
+    </div>
+    <div class="lightbox__thumbs" data-lb-thumbs></div>
+  </dialog>
+</body>
+</html>

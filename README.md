@@ -8,6 +8,7 @@ De site is gemaakt met gewone HTML, CSS en JavaScript. Er is geen framework en g
 
 - **Homepage** (`index.html`): over ons, wat we bieden, de nieuwste optredens, boekingsinformatie en een kaart met onze locatie.
 - **Optredens** (`optredens.html`): alle optredens met hun fotoalbum, het nieuwste bovenaan.
+- **Tijdlijn** (`Timeline/index.html`): de geschiedenis van de band, te openen via het kleine linkje onderaan. Nieuwe momenten zet je bovenaan in `js/timeline-data.js`, de foto's staan in `img/timeline/`.
 
 Als je op een optreden klikt, gaat een fotoviewer open. Je bladert met de pijltjes, het toetsenbord of door te swipen op je telefoon.
 
