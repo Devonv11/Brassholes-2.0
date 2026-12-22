@@ -54,6 +54,10 @@ Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes op
 - De lettertypen staan in `fonts/`, dus daarvoor is geen verbinding met Google nodig.
 - Bovenin elke pagina staat een Content Security Policy. Die blokkeert scripts, afbeeldingen en andere inhoud van buitenaf en ook inline `<script>`- en `style`-code. Voeg je een externe dienst toe, zet het adres dan in die regel, anders laadt hij niet.
 
+## Statistieken
+
+De bezoeken worden geteld met Umami op de eigen server, zonder cookies. De teller werkt alleen op brassholes.nl. Het overzicht staat op `brassholes.nl/statistieken`, achter een login.
+
 ## Contact
 
 Wil je ons boeken? Mail naar [bholes.brass@gmail.com](mailto:bholes.brass@gmail.com).

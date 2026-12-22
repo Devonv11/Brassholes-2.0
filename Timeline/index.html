@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <!-- Alleen eigen bestanden toestaan; externe spelers en de kaart staan bij frame-src -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tijdlijn – The Brassholes</title>
   <meta name="description" content="De geschiedenis van The Brassholes: van sextet in 2018 tot vijf keer kampioen.">
@@ -23,6 +23,8 @@
   <script src="../js/timeline-data.js" defer></script>
   <script src="../js/timeline.js" defer></script>
   <script src="../js/main.js" defer></script>
+  <!-- Bezoekersteller (Umami op de eigen server, zonder cookies); telt alleen op brassholes.nl -->
+  <script defer src="/stats/script.js" data-website-id="9f73a3fa-af3b-4857-84ba-febc45fd4bcc" data-domains="brassholes.nl" data-host-url="/stats"></script>
 </head>
 <body>
   <a class="skip-link" href="#tijdlijn">Naar inhoud</a>
