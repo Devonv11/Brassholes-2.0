@@ -56,7 +56,7 @@ Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes op
 
 ## Statistieken
 
-De bezoeken worden geteld met Umami op de eigen server, zonder cookies. De teller werkt alleen op brassholes.nl. Het overzicht staat op `brassholes.nl/statistieken`, achter een login.
+De bezoeken worden geteld met Umami op de eigen server, zonder cookies. De teller werkt alleen op brassholes.nl en www.brassholes.nl. Het overzicht staat op `brassholes.nl/statistieken`, achter een login.
 
 ## Contact
 
