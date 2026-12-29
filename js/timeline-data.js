@@ -82,7 +82,8 @@ const TIMELINE = [
 
 const HONORARY = [
   { place: 1, label: 'Oprichters', since: '2018', members: [
-    { name: 'Robin' }, { name: 'Dennis' }, { name: 'Niels' }, { name: 'Stefan' }, { name: 'Yesper' },
+    { name: 'Robin', photo: 'img/ereleden/robin.webp' }, { name: 'Dennis', photo: 'img/ereleden/dennis.webp' }, { name: 'Niels', photo: 'img/ereleden/niels.webp' },
+    { name: 'Stefan', photo: 'img/ereleden/stefan.webp' }, { name: 'Yesper', photo: 'img/ereleden/yesper.webp' },
   ] },
   { place: 2, label: 'Lid sinds', since: '2019', members: [
     { name: 'Nick', photo: 'img/ereleden/nick.webp' }, { name: 'Devon', photo: 'img/ereleden/devon.webp' },
