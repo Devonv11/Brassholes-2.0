@@ -100,6 +100,6 @@ const HONORARY = [
 const FORMER = [
   { name: 'Rob', years: '2018 – 2019', role: 'Sousafoon', note: 'Geroyeerd' },
   { name: 'Jasper', years: '2019', role: '3e trompet' },
-  { name: 'Gerben', years: '2019 – 2020', role: '3e trompet' },
+  { name: 'Gerben', years: '2019 – 2020', role: '3e trompet', note: 'Had geen uitdaging' },
   { name: 'Michel', second: 'Tapatai', years: '2020 – 2022', role: '3e trompet' },
 ];
