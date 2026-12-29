@@ -10,8 +10,18 @@
     return el;
   };
 
-  // Medaille met ster, voor het label van ereleden
+  // Medaille met ster, voor het label van ereleden en de knop
   const MEDAL = 'M4.5 .5h4.8L11 4.9a10 10 0 0 0-3.4 1ZM19.5 .5h-4.8L13 4.9a10 10 0 0 1 3.4 1ZM12 7a8 8 0 1 0 0 16 8 8 0 0 0 0-16ZM12.0 9.2L13.6 12.8L17.5 13.2L14.6 15.8L15.4 19.7L12.0 17.7L8.6 19.7L9.4 15.8L6.5 13.2L10.4 12.8Z';
+  const medal = () => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', MEDAL);
+    path.setAttribute('fill-rule', 'evenodd');
+    svg.append(path);
+    return svg;
+  };
 
   let list = null;
   let current = '';
@@ -63,14 +73,7 @@
     if (item.badge) {
       // Op de foto, of boven de titel als er geen foto is
       const badge = make('span', 'tl__badge');
-      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      svg.setAttribute('viewBox', '0 0 24 24');
-      svg.setAttribute('aria-hidden', 'true');
-      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-      path.setAttribute('d', MEDAL);
-      path.setAttribute('fill-rule', 'evenodd');
-      svg.append(path);
-      badge.append(svg, item.badge);
+      badge.append(medal(), item.badge);
       (li.querySelector('.tl__media') || body).prepend(badge);
     }
     list.append(li);
@@ -119,7 +122,9 @@
     li.append(heads, block);
     steps.append(li);
   });
-  document.querySelector('[data-honor-open]').addEventListener('click', () => podium.showModal());
+  const openHonor = document.querySelector('[data-honor-open]');
+  openHonor.prepend(medal());
+  openHonor.addEventListener('click', () => podium.showModal());
   podium.addEventListener('click', (e) => {
     if (e.target === podium || e.target.closest('[data-honor-close]')) podium.close();
   });
