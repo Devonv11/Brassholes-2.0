@@ -12,16 +12,19 @@
 
   // Medaille met ster, voor het label van ereleden en de knop
   const MEDAL = 'M4.5 .5h4.8L11 4.9a10 10 0 0 0-3.4 1ZM19.5 .5h-4.8L13 4.9a10 10 0 0 1 3.4 1ZM12 7a8 8 0 1 0 0 16 8 8 0 0 0 0-16ZM12.0 9.2L13.6 12.8L17.5 13.2L14.6 15.8L15.4 19.7L12.0 17.7L8.6 19.7L9.4 15.8L6.5 13.2L10.4 12.8Z';
-  const medal = () => {
+  const icon = (d) => {
     const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     svg.setAttribute('viewBox', '0 0 24 24');
     svg.setAttribute('aria-hidden', 'true');
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-    path.setAttribute('d', MEDAL);
+    path.setAttribute('d', d);
     path.setAttribute('fill-rule', 'evenodd');
     svg.append(path);
     return svg;
   };
+  const medal = () => icon(MEDAL);
+  // Grafsteen met kruis, voor de knop met gestopte leden
+  const GRAVE = 'M5 19V9a7 7 0 0 1 14 0v10ZM11 6v2.5H8.5v2H11V16h2v-5.5h2.5v-2H13V6ZM2.5 20.5h19v2h-19Z';
 
   let list = null;
   let current = '';
@@ -127,5 +130,22 @@
   openHonor.addEventListener('click', () => podium.showModal());
   podium.addEventListener('click', (e) => {
     if (e.target === podium || e.target.closest('[data-honor-close]')) podium.close();
+  });
+
+  // Gestopte leden
+  const former = document.querySelector('[data-former]');
+  FORMER.forEach((m) => {
+    const stone = make('li', 'former__stone');
+    stone.append(make('span', 'former__name', m.name));
+    if (m.second) stone.append(make('span', 'former__second', m.second));
+    stone.append(make('span', 'former__years', m.years), make('span', 'former__role', m.role));
+    if (m.note) stone.append(make('span', 'former__note', m.note));
+    former.querySelector('[data-former-list]').append(stone);
+  });
+  const openFormer = document.querySelector('[data-former-open]');
+  openFormer.append(icon(GRAVE));
+  openFormer.addEventListener('click', () => former.showModal());
+  former.addEventListener('click', (e) => {
+    if (e.target === former || e.target.closest('[data-former-close]')) former.close();
   });
 }

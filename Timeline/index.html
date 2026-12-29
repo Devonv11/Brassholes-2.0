@@ -48,7 +48,10 @@
     <div class="tl-bg" data-tl-bg aria-hidden="true"><img alt=""><img alt=""></div>
     <section class="page-hero">
       <div class="container">
-        <button type="button" class="tl-honor" data-honor-open>Ereleden</button>
+        <div class="tl-top">
+          <button type="button" class="tl-honor" data-honor-open>Ereleden</button>
+          <button type="button" class="tl-former" aria-label="Gestopte leden" title="Gestopte leden" data-former-open></button>
+        </div>
         <h1>Van sextet tot vijf gele vaandels</h1>
         <p class="lead tl-intro">Het verhaal van The Brassholes sinds 2018, met het nieuwste bovenaan.</p>
         <nav class="tl-years" aria-label="Ga naar jaar" data-tl-years></nav>
@@ -98,6 +101,14 @@
     <h2 class="podium__title" id="podium-titel">Onze ereleden</h2>
     <p class="podium__intro">Vijf jaar of langer bij The Brassholes, en daarom door Hans Vonk benoemd tot erelid.</p>
     <ol class="podium__steps" data-honor-steps></ol>
+  </dialog>
+
+  <!-- Gestopte leden -->
+  <dialog class="podium former" data-former aria-labelledby="gestopt-titel">
+    <button class="podium__close" data-former-close aria-label="Sluiten">&times;</button>
+    <h2 class="podium__title" id="gestopt-titel">Gestopte leden</h2>
+    <p class="podium__intro">Zij speelden eerder mee met The Brassholes.</p>
+    <ul class="former__list" data-former-list></ul>
   </dialog>
 
   <!-- Fotoviewer -->

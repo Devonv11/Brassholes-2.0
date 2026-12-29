@@ -64,7 +64,7 @@
 
 /* Podium met ereleden */
 .tl-honor {
-  display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; margin-bottom: 1rem; padding: .3rem .9rem .3rem .7rem;
+  display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; padding: .3rem .9rem .3rem .7rem;
   border: 1px solid rgb(251 203 12 / .45); border-radius: 999px; background: none; color: var(--yellow); font: 600 .9rem/1.4 var(--font-body); cursor: pointer; transition: background .2s, color .2s;
 }
 .tl-honor:hover { background: var(--yellow); color: var(--ink); }
@@ -100,4 +100,24 @@
   .podium__intro { font-size: .95rem; line-height: 1.5; }
   .podium__heads { gap: .7rem .3rem; padding-inline: 0; }
   .podium__head { width: calc(50% - .2rem); max-width: 56px; }
+}
+
+/* Gestopte leden */
+.tl-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.tl-former { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: rgb(255 255 255 / .5); cursor: pointer; transition: color .2s; }
+.tl-former:hover { color: var(--yellow); }
+.tl-former svg { width: 24px; height: 24px; fill: currentColor; stroke: none; }
+.former { width: min(820px, calc(100vw - 1.5rem)); }
+.former__list { list-style: none; margin: 0; padding: 0 .5rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(.75rem, 2.5vw, 1.5rem); }
+.former__stone {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .25rem; min-height: 215px; padding: 1.8rem .5rem 1.2rem;
+  border-radius: 999px 999px 0 0; background: #8b8b91; color: var(--ink); box-shadow: inset 0 -10px 0 #6f6f75;
+}
+.former__name { font: 800 clamp(1.3rem, 1.1rem + .8vw, 1.7rem)/1.1 var(--font-display); }
+.former__years { font-weight: 700; }
+.former__second { font: 700 1.1rem/1.1 var(--font-display); }
+.former__role { font-size: .9rem; }
+.former__note { font-size: .9rem; font-weight: 700; }
+@media (max-width: 560px) {
+  .former__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; }
 }

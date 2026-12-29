@@ -56,6 +56,10 @@ Wie 5 jaar lid is, wordt erelid. Dat zet je op twee plekken in `js/timeline-data
 1. Bovenin bij `TIMELINE`: een nieuw moment met `badge: 'Erelid'` voor het medaillelabel op de foto.
 2. Onderin bij `HONORARY`: de naam op het podium, dat opent met de knop **Ereleden** op de tijdlijn. Zet een uitgeknipt hoofd met doorzichtige achtergrond (320 pixels hoog) in `img/ereleden/`. Zonder `photo` verschijnt een vraagteken.
 
+## Gestopte leden
+
+De knop met de grafsteen rechtsboven op de tijdlijn toont de gestopte leden. Die staan onderin `js/timeline-data.js` bij `FORMER`.
+
 ## Privacy en beveiliging
 
 - De lettertypen staan in `fonts/`, dus daarvoor is geen verbinding met Google nodig.
