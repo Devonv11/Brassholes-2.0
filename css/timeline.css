@@ -37,6 +37,16 @@
 .tl__album:hover { color: #fff; }
 .tl__item:nth-child(odd) .tl__media { justify-self: end; }
 
+/* Medaillelabel voor ereleden, in de stijl van het bekerlabel bij de albums */
+.tl__badge {
+  display: inline-flex; align-items: center; gap: .35rem; margin-bottom: .8rem;
+  background: var(--yellow); color: var(--ink); font-size: .85rem; font-weight: 700; line-height: 1.4; padding: .4rem .75rem .4rem .55rem; border-radius: 999px;
+}
+.tl__badge svg { width: 20px; height: 20px; fill: currentColor; }
+.tl__media { position: relative; }
+.tl__media .tl__badge { position: absolute; top: .75rem; left: .75rem; margin: 0; box-shadow: 0 4px 14px rgb(0 0 0 / .35); }
+.tl__item:nth-child(even) .tl__media { justify-self: start; }
+
 /* Gewonnen: geel vlak */
 .tl__item--win .tl__body { padding: clamp(1.4rem, 2.5vw, 2.2rem); background: var(--yellow); }
 .tl__item--win .tl__body > * { color: var(--ink); }
