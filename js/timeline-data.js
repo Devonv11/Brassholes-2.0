@@ -76,3 +76,20 @@ const TIMELINE = [
   {"date": "21-03-2019", "title": "Nick komt erbij", "text": "Na een aantal moeizaame repetities achter de rug te hebben gehad, besluiten de heren van de sextet dat ze een drummer nodig hebben. Ze hebben Nick zover gekregen om zich aan te sluiten bij de sextet.", "photo": "img/timeline/S2rc4Rz.jpg", "size": [1080, 720]},
   {"date": "22-11-2018", "title": "Oprichting", "text": "Na een optreden van K&G besluit trompetist Robin, een peiling te doen onder de jonge leden van show- and marching band van K&G. Hij stelt de brandende vraag: Zou jij het leuk vinden om bij een nieuw bandje te spelen? Hij stelt de vraag aan de trombonisten Dennis & Niels, de baritonist Stefan, de trompetist Yesper, en aan de sousafonist Rob. Allen stemde ze in. De sextet uit Leiden is opgericht."},
 ];
+
+// Podium met ereleden: place = plek, label = tekst op het blok
+// photo = (optioneel) uitgeknipt hoofd met doorzichtige achtergrond, 320 pixels hoog
+
+const HONORARY = [
+  { place: 1, label: 'Oprichters', since: '2018', members: [
+    { name: 'Robin' }, { name: 'Dennis' }, { name: 'Niels' }, { name: 'Stefan' }, { name: 'Yesper' },
+  ] },
+  { place: 2, label: 'Lid sinds', since: '2019', members: [
+    { name: 'Nick', photo: 'img/ereleden/nick.webp' }, { name: 'Devon', photo: 'img/ereleden/devon.webp' },
+    { name: 'Mark', photo: 'img/ereleden/mark.webp' }, { name: 'Glenn', photo: 'img/ereleden/glenn.webp' },
+    { name: 'Justin', photo: 'img/ereleden/justin.webp' }, { name: 'Xander', photo: 'img/ereleden/xander.webp' },
+  ] },
+  { place: 3, label: 'Lid sinds', since: '2021', members: [
+    { name: 'Nigel', photo: 'img/ereleden/nigel.webp' }, { name: 'Mathijs', photo: 'img/ereleden/mathijs.webp' },
+  ] },
+];

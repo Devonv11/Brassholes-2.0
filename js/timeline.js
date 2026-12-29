@@ -93,4 +93,34 @@
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   root.querySelectorAll('.tl__item').forEach((li) => observer.observe(li));
+
+  // Podium met ereleden
+  const podium = document.querySelector('[data-honor]');
+  const steps = podium.querySelector('[data-honor-steps]');
+  HONORARY.forEach((step) => {
+    const li = make('li', `podium__step podium__step--${step.place}`);
+    const heads = make('ul', 'podium__heads');
+    step.members.forEach((m) => {
+      const head = make('li', 'podium__head');
+      if (m.photo) {
+        const img = make('img', 'podium__photo');
+        img.src = base + m.photo;
+        img.alt = '';
+        img.loading = 'lazy';
+        head.append(img);
+      } else {
+        head.append(make('span', 'podium__photo podium__photo--none', '?'));
+      }
+      head.append(make('span', 'podium__name', m.name));
+      heads.append(head);
+    });
+    const block = make('div', 'podium__block');
+    block.append(make('span', 'podium__place', String(step.place)), make('span', 'podium__label', `${step.label} ${step.since}`));
+    li.append(heads, block);
+    steps.append(li);
+  });
+  document.querySelector('[data-honor-open]').addEventListener('click', () => podium.showModal());
+  podium.addEventListener('click', (e) => {
+    if (e.target === podium || e.target.closest('[data-honor-close]')) podium.close();
+  });
 }

@@ -49,6 +49,13 @@ De fotomappen in `img/` beginnen met het jaartal, bijvoorbeeld `2025_groenlo`. Z
 
 Het nieuwe optreden staat dan vanzelf op de optredens-pagina. De bovenste zes optredens uit de lijst komen ook op de homepage, het nieuwste groot: op een telefoon zie je er 2, op een middelgroot scherm 5 en op een groot scherm 6. De vijf prijzen in het gele kampioensblok staan los daarvan in `index.html`. Dat aantal pas je aan met `HOME_ALBUMS` in `js/albums.js`.
 
+## Ereleden
+
+Wie 5 jaar lid is, wordt erelid. Dat zet je op twee plekken in `js/timeline-data.js`:
+
+1. Bovenin bij `TIMELINE`: een nieuw moment met `badge: 'Erelid'` voor het medaillelabel op de foto.
+2. Onderin bij `HONORARY`: de naam op het podium, dat opent met de knop **Ereleden** op de tijdlijn. Zet een uitgeknipt hoofd met doorzichtige achtergrond (320 pixels hoog) in `img/ereleden/`. Zonder `photo` verschijnt een vraagteken.
+
 ## Privacy en beveiliging
 
 - De lettertypen staan in `fonts/`, dus daarvoor is geen verbinding met Google nodig.

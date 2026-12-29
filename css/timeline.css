@@ -61,3 +61,38 @@
   .tl__item::before { left: 9px; top: 14px; }
   .tl__item:nth-child(n) .tl__body, .tl__item:nth-child(n) .tl__media { grid-column: 1; grid-row: auto; justify-self: start; }
 }
+
+/* Podium met ereleden */
+.tl-honor { margin-top: 1.5rem; }
+.podium {
+  width: min(1080px, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); margin: auto; padding: clamp(1.5rem, 4vw, 3rem) clamp(.75rem, 3vw, 2.5rem) 0;
+  overflow: auto; border: 0; background: var(--ink-2); color: var(--text); text-align: center;
+}
+.podium::backdrop { background: rgb(0 0 0 / .8); }
+.podium__close { position: absolute; top: .5rem; right: .5rem; width: 48px; height: 48px; border: 0; background: none; color: #fff; font-size: 2.2rem; line-height: 1; cursor: pointer; }
+.podium__title { margin: 0 2rem .5rem; font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem); }
+.podium__intro { margin: 0 auto clamp(1.5rem, 4vw, 2.5rem); max-width: 44ch; color: rgb(255 255 255 / .84); }
+.podium__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1.1fr 1fr; align-items: end; }
+.podium__step--1 { order: 2; }
+.podium__step--2 { order: 1; }
+.podium__step--3 { order: 3; }
+.podium__heads { list-style: none; margin: 0; padding: 0 .25rem .9rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem .5rem; }
+.podium__head { width: clamp(50px, 9vw, 92px); display: flex; flex-direction: column; align-items: center; justify-content: end; gap: .35rem; }
+.podium__photo {
+  width: auto; max-width: 100%; height: clamp(58px, 10vw, 108px); object-fit: contain;
+  filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff);
+}
+.podium__photo--none { display: grid; place-items: center; width: 78%; border-radius: 48% 48% 46% 46%; background: var(--ink-3); color: var(--yellow); font: 800 1.8rem/1 var(--font-display); }
+.podium__name { font-size: clamp(.78rem, .7rem + .4vw, 1rem); font-weight: 700; }
+.podium__block { display: flex; flex-direction: column; align-items: center; padding: .6rem .4rem; background: var(--yellow); color: var(--ink); }
+.podium__step--1 .podium__block { min-height: clamp(170px, 24vw, 250px); }
+.podium__step--2 .podium__block { min-height: clamp(110px, 15vw, 160px); background: var(--yellow-dark); }
+.podium__step--3 .podium__block { min-height: clamp(75px, 10vw, 105px); background: var(--yellow-dark); }
+.podium__place { font: 800 clamp(2.6rem, 1.6rem + 4vw, 5rem)/1 var(--font-display); }
+.podium__label { font-size: clamp(.75rem, .7rem + .3vw, 1rem); font-weight: 700; line-height: 1.25; }
+@media (max-width: 560px) {
+  .podium { padding-inline: .4rem; }
+  .podium__intro { font-size: .95rem; line-height: 1.5; }
+  .podium__heads { gap: .7rem .3rem; padding-inline: 0; }
+  .podium__head { width: calc(50% - .2rem); max-width: 56px; }
+}

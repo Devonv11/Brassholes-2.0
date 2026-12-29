@@ -51,6 +51,7 @@
         <h1>Van sextet tot vijf gele vaandels</h1>
         <p class="lead tl-intro">Het verhaal van The Brassholes sinds 2018, met het nieuwste bovenaan.</p>
         <nav class="tl-years" aria-label="Ga naar jaar" data-tl-years></nav>
+        <button type="button" class="btn tl-honor" data-honor-open>Ereleden</button>
       </div>
     </section>
     <section class="tl container" id="tijdlijn" aria-label="Tijdlijn" data-tl></section>
@@ -90,6 +91,14 @@
   <div class="toast" role="status" aria-live="polite" data-toast></div>
 
   <a class="to-top" href="#top" aria-label="Terug naar boven" data-to-top></a>
+
+  <!-- Podium met ereleden -->
+  <dialog class="podium" data-honor aria-labelledby="podium-titel">
+    <button class="podium__close" data-honor-close aria-label="Sluiten">&times;</button>
+    <h2 class="podium__title" id="podium-titel">Onze ereleden</h2>
+    <p class="podium__intro">Vijf jaar of langer bij The Brassholes, en daarom door Hans Vonk benoemd tot erelid.</p>
+    <ol class="podium__steps" data-honor-steps></ol>
+  </dialog>
 
   <!-- Fotoviewer -->
   <dialog class="lightbox" data-lightbox aria-label="Fotoviewer">
