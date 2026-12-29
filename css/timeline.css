@@ -63,8 +63,12 @@
 }
 
 /* Podium met ereleden */
-.tl-honor { display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1.5rem; }
-.tl-honor svg { width: 24px; height: 24px; fill: currentColor; }
+.tl-honor {
+  display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; margin-bottom: 1rem; padding: .3rem .9rem .3rem .7rem;
+  border: 1px solid rgb(251 203 12 / .45); border-radius: 999px; background: none; color: var(--yellow); font: 600 .9rem/1.4 var(--font-body); cursor: pointer; transition: background .2s, color .2s;
+}
+.tl-honor:hover { background: var(--yellow); color: var(--ink); }
+.tl-honor svg { width: 18px; height: 18px; fill: currentColor; }
 .podium {
   width: min(1080px, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); margin: auto; padding: clamp(1.5rem, 4vw, 3rem) clamp(.75rem, 3vw, 2.5rem) 0;
   overflow: auto; border: 0; background: var(--ink-2); color: var(--text); text-align: center;
